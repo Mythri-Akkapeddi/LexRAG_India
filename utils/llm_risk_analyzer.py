@@ -1,7 +1,7 @@
 import requests
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-OLLAMA_MODEL = "llama2"  # Or use "mistral", "codellama", etc.
+OLLAMA_MODEL = "llama2"  # Or "mistral", "codellama", etc.
 
 def build_prompt(input_clause, similar_clauses):
     examples = "\n\n".join([

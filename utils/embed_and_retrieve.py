@@ -4,7 +4,7 @@ import numpy as np
 from sentence_transformers import SentenceTransformer
 from pathlib import Path
 
-# Load your sentence-transformer model (same as the one used for dataset)
+# Load sentence-transformer model (same as the one used for dataset)
 model = SentenceTransformer("all-MiniLM-L6-v2")  
 
 # Paths
